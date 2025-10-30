@@ -1,0 +1,14 @@
+# Visual Studio temporários
+.vs/
+*.user
+*.suo
+
+# Pastas de build
+bin/
+obj/
+
+# Outros arquivos a ignorar
+*.db
+*.log
+*.cache
+*.tmp
